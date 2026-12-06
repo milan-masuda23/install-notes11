@@ -1,0 +1,6 @@
+[user]
+	name = Milan Masuda
+	email = milan-masuda23@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
